@@ -6,9 +6,9 @@
 
 | 编号 | 测试问题 | 环境 | 结果 |
 | --- | --- | --- | --- |
-| [001 · Bun 1.5](cases/001-bun-1.5/) | 把 TypeScript 提前编译成机器码，能省多少体积和时间？ | Apple M5 · macOS 26.6 · 2026-12-19 | [报告](cases/001-bun-1.5/REPORT.md) · [原始数据](cases/001-bun-1.5/results/2026-12-19-apple-m5.json) |
+| [001 · Bun 1.5](cases/001-bun-1.5/) | 从 1.4.5 升到 1.5.0 后，旧命令、裁剪和 AOT 各改变了什么？ | Apple M5 · macOS 26.6 · 2026-12-19 | [报告](cases/001-bun-1.5/REPORT.md) · [原始数据](cases/001-bun-1.5/results/) |
 
-[![同一份 HTTP 服务编译后的独立文件大小](cases/001-bun-1.5/size.png)](cases/001-bun-1.5/)
+[![同一份 HTTP 服务编译后的独立文件大小](cases/001-bun-1.5/upgrade.png)](cases/001-bun-1.5/)
 
 ## 从第一组数据开始
 
@@ -17,7 +17,7 @@
 ```sh
 git clone https://github.com/lidegejingHk/software-benchmarks.git
 cd software-benchmarks/cases/001-bun-1.5
-python3 run.py --read results/2026-12-19-apple-m5.json
+python3 upgrade.py --read results/2026-12-19-upgrade-1.json
 ```
 
 想自己跑一遍，请先看[环境要求和复跑命令](cases/001-bun-1.5/README.md)。每个案例单独说明依赖，仓库根目录无需装包。

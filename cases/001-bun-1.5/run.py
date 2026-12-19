@@ -184,7 +184,7 @@ def summary(data):
     for r in calls:
         mem = f"{median(r['bytes'])/MIB:.4f}" if r["bytes"] else "n/a"
         print(f"{r['cmd']:32} {median(r['ms']):9.3f} {mem:>11}")
-    print("\nHTTP    first ms     cold QPS   steady QPS    RSS MiB    retries   failures")
+    print("\nHTTP    first ms     0-1s QPS    1-11s QPS    RSS MiB    retries   failures")
     for mode in ("JIT", "AOT"):
         group = [r for r in web if r["mode"] == mode]
         print(f"{mode:5} {median(r['first_ms'] for r in group):10.3f}"

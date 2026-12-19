@@ -1,0 +1,2455 @@
+{
+  "environment": {
+    "date": "2026-12-19",
+    "system": "Darwin",
+    "release": "26.6.2",
+    "arch": "arm64",
+    "python": "3.12.6",
+    "bun": {
+      "1.4.5": "1.4.5+a7733435c",
+      "1.5.0": "1.5.0+9749a871a"
+    },
+    "cpu": "Apple M5",
+    "memory_gib": 32.0
+  },
+  "builds": [
+    {
+      "case": "server",
+      "mode": "old-jit",
+      "round": 1,
+      "version": "1.4.5",
+      "command": "bun build --compile ./server.ts --outfile ./server-old-jit",
+      "ms": 194.351916,
+      "size": 89160066
+    },
+    {
+      "case": "server",
+      "mode": "jit",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun build --compile ./server.ts --outfile ./server-jit",
+      "ms": 106.252209,
+      "size": 139496658
+    },
+    {
+      "case": "server",
+      "mode": "jit-trim",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./server.ts --outfile ./server-jit-trim",
+      "ms": 48.505625,
+      "size": 71533266
+    },
+    {
+      "case": "server",
+      "mode": "aot",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun compile ./server.ts --outfile ./server-aot",
+      "ms": 98.987083,
+      "size": 53551714
+    },
+    {
+      "case": "server",
+      "mode": "aot-trim",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./server.ts --outfile ./server-aot-trim",
+      "ms": 85.187416,
+      "size": 25696018
+    },
+    {
+      "case": "server",
+      "mode": "jit",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun build --compile ./server.ts --outfile ./server-jit",
+      "ms": 20.705334,
+      "size": 139496658
+    },
+    {
+      "case": "server",
+      "mode": "jit-trim",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./server.ts --outfile ./server-jit-trim",
+      "ms": 43.613708,
+      "size": 71533266
+    },
+    {
+      "case": "server",
+      "mode": "aot",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun compile ./server.ts --outfile ./server-aot",
+      "ms": 99.142666,
+      "size": 53551714
+    },
+    {
+      "case": "server",
+      "mode": "aot-trim",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./server.ts --outfile ./server-aot-trim",
+      "ms": 80.593709,
+      "size": 25696018
+    },
+    {
+      "case": "server",
+      "mode": "old-jit",
+      "round": 2,
+      "version": "1.4.5",
+      "command": "bun build --compile ./server.ts --outfile ./server-old-jit",
+      "ms": 197.888125,
+      "size": 89160066
+    },
+    {
+      "case": "server",
+      "mode": "jit-trim",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./server.ts --outfile ./server-jit-trim",
+      "ms": 42.118333,
+      "size": 71533266
+    },
+    {
+      "case": "server",
+      "mode": "aot",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun compile ./server.ts --outfile ./server-aot",
+      "ms": 89.547375,
+      "size": 53551714
+    },
+    {
+      "case": "server",
+      "mode": "aot-trim",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./server.ts --outfile ./server-aot-trim",
+      "ms": 81.669792,
+      "size": 25696018
+    },
+    {
+      "case": "server",
+      "mode": "old-jit",
+      "round": 3,
+      "version": "1.4.5",
+      "command": "bun build --compile ./server.ts --outfile ./server-old-jit",
+      "ms": 98.785875,
+      "size": 89160066
+    },
+    {
+      "case": "server",
+      "mode": "jit",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun build --compile ./server.ts --outfile ./server-jit",
+      "ms": 19.667666,
+      "size": 139496658
+    },
+    {
+      "case": "server",
+      "mode": "aot",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun compile ./server.ts --outfile ./server-aot",
+      "ms": 93.322834,
+      "size": 53551714
+    },
+    {
+      "case": "server",
+      "mode": "aot-trim",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./server.ts --outfile ./server-aot-trim",
+      "ms": 91.840375,
+      "size": 25696018
+    },
+    {
+      "case": "server",
+      "mode": "old-jit",
+      "round": 4,
+      "version": "1.4.5",
+      "command": "bun build --compile ./server.ts --outfile ./server-old-jit",
+      "ms": 103.855167,
+      "size": 89160066
+    },
+    {
+      "case": "server",
+      "mode": "jit",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun build --compile ./server.ts --outfile ./server-jit",
+      "ms": 22.891917,
+      "size": 139496658
+    },
+    {
+      "case": "server",
+      "mode": "jit-trim",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./server.ts --outfile ./server-jit-trim",
+      "ms": 39.914667,
+      "size": 71533266
+    },
+    {
+      "case": "server",
+      "mode": "aot-trim",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./server.ts --outfile ./server-aot-trim",
+      "ms": 82.605209,
+      "size": 25696018
+    },
+    {
+      "case": "server",
+      "mode": "old-jit",
+      "round": 5,
+      "version": "1.4.5",
+      "command": "bun build --compile ./server.ts --outfile ./server-old-jit",
+      "ms": 111.448958,
+      "size": 89160066
+    },
+    {
+      "case": "server",
+      "mode": "jit",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun build --compile ./server.ts --outfile ./server-jit",
+      "ms": 27.676167,
+      "size": 139496658
+    },
+    {
+      "case": "server",
+      "mode": "jit-trim",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./server.ts --outfile ./server-jit-trim",
+      "ms": 42.075583,
+      "size": 71533266
+    },
+    {
+      "case": "server",
+      "mode": "aot",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun compile ./server.ts --outfile ./server-aot",
+      "ms": 94.341208,
+      "size": 53551714
+    },
+    {
+      "case": "check-dist",
+      "mode": "old-jit",
+      "round": 1,
+      "version": "1.4.5",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-old-jit",
+      "ms": 108.239584,
+      "size": 89160066
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-jit",
+      "ms": 18.61275,
+      "size": 139496658
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit-trim",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./check-dist.ts --outfile ./check-dist-jit-trim",
+      "ms": 40.460708,
+      "size": 71533266
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun compile ./check-dist.ts --outfile ./check-dist-aot",
+      "ms": 116.888292,
+      "size": 54294754
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot-trim",
+      "round": 1,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./check-dist.ts --outfile ./check-dist-aot-trim",
+      "ms": 127.823917,
+      "size": 25448338
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-jit",
+      "ms": 21.312292,
+      "size": 139496658
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit-trim",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./check-dist.ts --outfile ./check-dist-jit-trim",
+      "ms": 41.477208,
+      "size": 71533266
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun compile ./check-dist.ts --outfile ./check-dist-aot",
+      "ms": 110.155958,
+      "size": 54294754
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot-trim",
+      "round": 2,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./check-dist.ts --outfile ./check-dist-aot-trim",
+      "ms": 99.837792,
+      "size": 25448338
+    },
+    {
+      "case": "check-dist",
+      "mode": "old-jit",
+      "round": 2,
+      "version": "1.4.5",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-old-jit",
+      "ms": 143.729333,
+      "size": 89160066
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit-trim",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./check-dist.ts --outfile ./check-dist-jit-trim",
+      "ms": 45.424833,
+      "size": 71533266
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun compile ./check-dist.ts --outfile ./check-dist-aot",
+      "ms": 126.769417,
+      "size": 54294754
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot-trim",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./check-dist.ts --outfile ./check-dist-aot-trim",
+      "ms": 114.015084,
+      "size": 25448338
+    },
+    {
+      "case": "check-dist",
+      "mode": "old-jit",
+      "round": 3,
+      "version": "1.4.5",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-old-jit",
+      "ms": 107.703416,
+      "size": 89160066
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit",
+      "round": 3,
+      "version": "1.5.0",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-jit",
+      "ms": 20.757417,
+      "size": 139496658
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun compile ./check-dist.ts --outfile ./check-dist-aot",
+      "ms": 122.926792,
+      "size": 54294754
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot-trim",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./check-dist.ts --outfile ./check-dist-aot-trim",
+      "ms": 122.715916,
+      "size": 25448338
+    },
+    {
+      "case": "check-dist",
+      "mode": "old-jit",
+      "round": 4,
+      "version": "1.4.5",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-old-jit",
+      "ms": 145.34225,
+      "size": 89160066
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-jit",
+      "ms": 19.199375,
+      "size": 139496658
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit-trim",
+      "round": 4,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./check-dist.ts --outfile ./check-dist-jit-trim",
+      "ms": 46.266125,
+      "size": 71533266
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot-trim",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun compile --trim ./check-dist.ts --outfile ./check-dist-aot-trim",
+      "ms": 108.64475,
+      "size": 25448338
+    },
+    {
+      "case": "check-dist",
+      "mode": "old-jit",
+      "round": 5,
+      "version": "1.4.5",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-old-jit",
+      "ms": 145.702334,
+      "size": 89160066
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun build --compile ./check-dist.ts --outfile ./check-dist-jit",
+      "ms": 19.500875,
+      "size": 139496658
+    },
+    {
+      "case": "check-dist",
+      "mode": "jit-trim",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun build --compile --trim ./check-dist.ts --outfile ./check-dist-jit-trim",
+      "ms": 41.944833,
+      "size": 71533266
+    },
+    {
+      "case": "check-dist",
+      "mode": "aot",
+      "round": 5,
+      "version": "1.5.0",
+      "command": "bun compile ./check-dist.ts --outfile ./check-dist-aot",
+      "ms": 120.439458,
+      "size": 54294754
+    }
+  ],
+  "faults": [
+    {
+      "mode": "old-jit",
+      "ms": 13.169417,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    },
+    {
+      "mode": "jit",
+      "ms": 32.65825,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 15.173583,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    },
+    {
+      "mode": "aot",
+      "ms": 13.510166,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 13.698084,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    },
+    {
+      "mode": "source",
+      "ms": 12.290708,
+      "code": 1,
+      "result": {
+        "checked": 202,
+        "missing": [
+          "assets/cart.css"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "mode": "old-jit",
+      "ms": 8.403333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "jit",
+      "ms": 9.578917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 9.967916,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "aot",
+      "ms": 8.906584,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.291417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "source",
+      "ms": 11.145083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 1
+    },
+    {
+      "mode": "jit",
+      "ms": 9.488291,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.735625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "aot",
+      "ms": 9.389125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.101583,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "source",
+      "ms": 11.31025,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.433208,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 2
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.957166,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "aot",
+      "ms": 9.221083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.967792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "source",
+      "ms": 12.337584,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.389708,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "jit",
+      "ms": 9.083875,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 3
+    },
+    {
+      "mode": "aot",
+      "ms": 9.019083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.099542,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "source",
+      "ms": 11.435292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.155292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "jit",
+      "ms": 9.335084,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.7375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 4
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.594041,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "source",
+      "ms": 11.264375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.106667,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "jit",
+      "ms": 9.436958,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.484458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "aot",
+      "ms": 9.205125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 5
+    },
+    {
+      "mode": "source",
+      "ms": 10.988,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.011,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "jit",
+      "ms": 9.249625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 11.528208,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "aot",
+      "ms": 8.942917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.033708,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 6
+    },
+    {
+      "mode": "source",
+      "ms": 12.074375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.287791,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "aot",
+      "ms": 9.517291,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.274333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "jit",
+      "ms": 8.903834,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.275416,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 7
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.873125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "source",
+      "ms": 10.531417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.05625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "aot",
+      "ms": 8.86375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.568834,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "jit",
+      "ms": 9.038375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 8
+    },
+    {
+      "mode": "jit",
+      "ms": 8.873292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.912375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "source",
+      "ms": 11.417042,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.537417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "aot",
+      "ms": 8.689583,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.154917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 9
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.739,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "jit",
+      "ms": 9.344333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.802792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "source",
+      "ms": 12.055125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.73925,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "aot",
+      "ms": 9.487,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 10
+    },
+    {
+      "mode": "aot",
+      "ms": 8.93975,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.262334,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "jit",
+      "ms": 9.581209,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.746792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "source",
+      "ms": 12.309042,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.682083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 11
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.338917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "aot",
+      "ms": 9.758041,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.515125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "jit",
+      "ms": 8.870708,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "old-jit",
+      "ms": 8.48,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "source",
+      "ms": 13.324041,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 12
+    },
+    {
+      "mode": "old-jit",
+      "ms": 9.63025,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "jit",
+      "ms": 12.91475,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 14.604167,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "aot",
+      "ms": 11.438167,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 13.901375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "source",
+      "ms": 11.847042,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 13
+    },
+    {
+      "mode": "jit",
+      "ms": 10.320666,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 16.417542,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "aot",
+      "ms": 9.584959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 14.08325,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "source",
+      "ms": 12.459958,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.849791,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 14
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.631042,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "aot",
+      "ms": 8.754667,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.842083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "source",
+      "ms": 11.620875,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.86225,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "jit",
+      "ms": 8.911417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 15
+    },
+    {
+      "mode": "aot",
+      "ms": 8.782584,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.159334,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "source",
+      "ms": 10.862458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.940125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "jit",
+      "ms": 9.399125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 10.312084,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 16
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 9.562917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "source",
+      "ms": 11.982333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "old-jit",
+      "ms": 12.317,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "jit",
+      "ms": 12.856959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 11.321334,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "aot",
+      "ms": 10.788833,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 17
+    },
+    {
+      "mode": "source",
+      "ms": 10.288209,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.127959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "jit",
+      "ms": 8.382541,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 9.195666,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "aot",
+      "ms": 7.903125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.496042,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 18
+    },
+    {
+      "mode": "source",
+      "ms": 9.778125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.225292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "aot",
+      "ms": 8.041458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 9.66375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "jit",
+      "ms": 8.28125,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.942625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 19
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.548584,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "source",
+      "ms": 9.741833,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.448792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "aot",
+      "ms": 8.411375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.882,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "jit",
+      "ms": 7.838625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 20
+    },
+    {
+      "mode": "jit",
+      "ms": 7.647375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "old-jit",
+      "ms": 7.155458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "source",
+      "ms": 10.056083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.971,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "aot",
+      "ms": 7.681417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.736,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 21
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.363,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "jit",
+      "ms": 7.943917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.77175,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "source",
+      "ms": 9.628208,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.965709,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "aot",
+      "ms": 7.362792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 22
+    },
+    {
+      "mode": "aot",
+      "ms": 7.369084,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.758375,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "jit",
+      "ms": 7.56625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.669666,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "source",
+      "ms": 9.664333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.202959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 23
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.566166,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "aot",
+      "ms": 7.273,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.986792,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "jit",
+      "ms": 7.5765,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.8265,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "source",
+      "ms": 9.819542,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 24
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.680208,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "jit",
+      "ms": 7.77075,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.727542,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "aot",
+      "ms": 7.345583,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.900417,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "source",
+      "ms": 9.55925,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 25
+    },
+    {
+      "mode": "jit",
+      "ms": 7.745791,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.793875,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "aot",
+      "ms": 7.458625,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 8.330959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "source",
+      "ms": 9.684041,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.795833,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 26
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.792416,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "aot",
+      "ms": 7.69875,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.951791,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "source",
+      "ms": 9.269083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.647292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "jit",
+      "ms": 7.788917,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 27
+    },
+    {
+      "mode": "aot",
+      "ms": 7.3935,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.747959,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "source",
+      "ms": 9.371083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.632708,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "jit",
+      "ms": 7.951292,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.713,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 28
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.956083,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "source",
+      "ms": 9.664875,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.799667,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "jit",
+      "ms": 7.848333,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 9.9765,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "aot",
+      "ms": 7.678708,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 29
+    },
+    {
+      "mode": "source",
+      "ms": 9.38675,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    },
+    {
+      "mode": "old-jit",
+      "ms": 6.74775,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    },
+    {
+      "mode": "jit",
+      "ms": 7.774458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    },
+    {
+      "mode": "jit-trim",
+      "ms": 8.775458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    },
+    {
+      "mode": "aot",
+      "ms": 7.745542,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    },
+    {
+      "mode": "aot-trim",
+      "ms": 7.684458,
+      "code": 0,
+      "result": {
+        "checked": 202,
+        "missing": []
+      },
+      "round": 30
+    }
+  ],
+  "migration": {
+    "1.4.5": [
+      {
+        "command": "bun build --compile ./bad.ts --outfile ./unchecked",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun build ./mode.ts --outfile ./mode.js",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun run ./mode.js",
+        "exit": 0,
+        "evidence": "development"
+      },
+      {
+        "command": "bun run ./serve.ts",
+        "exit": 0,
+        "evidence": "true"
+      },
+      {
+        "command": "bun run ./glob.ts",
+        "exit": 1,
+        "evidence": "not a function"
+      },
+      {
+        "command": "bun test ./sample.test.ts",
+        "exit": 1,
+        "evidence": "task.name"
+      },
+      {
+        "command": "bun lint",
+        "exit": 0,
+        "evidence": "PROJECT_LINT"
+      },
+      {
+        "command": "bun check -i",
+        "exit": 0,
+        "evidence": "",
+        "cache_created": false
+      }
+    ],
+    "1.5.0": [
+      {
+        "command": "bun build --compile ./bad.ts --outfile ./unchecked",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun build ./mode.ts --outfile ./mode.js",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun run ./mode.js",
+        "exit": 0,
+        "evidence": "production"
+      },
+      {
+        "command": "bun run ./serve.ts",
+        "exit": 0,
+        "evidence": "false"
+      },
+      {
+        "command": "bun compile ./bad.ts --outfile ./checked",
+        "exit": 1,
+        "evidence": "TS2322"
+      },
+      {
+        "command": "bun build --development ./mode.ts --outfile ./dev.js",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun run ./dev.js",
+        "exit": 0,
+        "evidence": "development"
+      },
+      {
+        "command": "bun run ./glob.ts",
+        "exit": 0,
+        "evidence": "./pages/cart.ts,./pages/home.ts"
+      },
+      {
+        "command": "bun test ./sample.test.ts",
+        "exit": 0,
+        "evidence": "1 pass"
+      },
+      {
+        "command": "bun lint",
+        "exit": 0,
+        "evidence": "PROJECT_LINT"
+      },
+      {
+        "command": "bun lint --no-script ./lint-probe.ts",
+        "exit": 1,
+        "evidence": "no-debugger"
+      },
+      {
+        "command": "bun check -i",
+        "exit": 0,
+        "evidence": "",
+        "cache_created": true
+      },
+      {
+        "command": "bun check -i",
+        "exit": 0,
+        "evidence": ""
+      },
+      {
+        "command": "bun check -i",
+        "exit": 1,
+        "evidence": "TS2322"
+      }
+    ]
+  }
+}
