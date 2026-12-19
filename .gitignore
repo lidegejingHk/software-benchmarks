@@ -1,0 +1,14 @@
+# Local runs and generated output
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+node_modules/
+local-results/
+my-run*.json
+cases/001-bun-1.5/out-*
+cases/001-bun-1.5/cli.js
+cases/001-bun-1.5/cli-aot
+cases/001-bun-1.5/server
+cases/001-bun-1.5/load
